@@ -52,7 +52,7 @@ It is currenlty based on Debian Trixie and has both a 64 bit and 32 bit userspac
 
 **Make sure to buy your SD cards from a trusted retail source.  In the United States of America, Wal-Mart, Best Buy, and Target are good sources.  Online, SD cards shipped and sold by Amazon are best.  Example of such is in this [link](https://www.amazon.com/Samsung-Electronics-microSDXC-Adapter-MB-ME256HA/dp/B08879MG33/ref=sr_1_1?dchild=1&keywords=evo%2Bselect&qid=1596658478&sr=8-1&th=1)**
 
--  Windows 10 users:  (**Please be sure you do not have Paragon Linux File Systems for Windows installed.  It will cause issues with completing these steps and may corrupt the SD card in the process.**)
+-  Windows 10/11 users:  (**Please be sure you do not have Paragon Linux File Systems for Windows installed.  It will cause issues with completing these steps and may corrupt the SD card in the process.**)
    -  Download the matching split .7z package for your device from the [Releases page](https://github.com/christianhaitian/dArkOS/releases):
         - dArkOS_RG353m_trixie_12222025.img.7z.001 (download all additional parts)
         - dArkOS_RG353m_trixie_12222025.img.7z.002 (download all additional parts)
