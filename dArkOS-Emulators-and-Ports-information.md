@@ -151,7 +151,7 @@ Extensions: .a78 .A78 .zip .ZIP \
 Bios: 7800 BIOS (U).rom
 
 ### Atari Jaguar
-Emulator: [lr-virtualjaguar](https://docs.libretro.com/library/virtual_jaguar/) \
+Emulator: [BigPEmu](https://www.richwhitehouse.com/jaguar/index.php) \
 Rom Folder: atarijaguar \
 Extensions: .j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG \
 Bios: None
