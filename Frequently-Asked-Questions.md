@@ -1,8 +1,8 @@
-1. [How do I configure my wifi connection in dArkOS?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions#q-how-do-i-configure-my-wifi-connection-in-darkos)
-2. [How do I SSH into dArkOS?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-dArkOS)
-3. [How do I change emulator cores in dArkOS?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-dArkOS)
-4. [How do I add and enable background music in dArkOS?](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions#q-how-do-i-add-and-enable-background-music-in-darkos)
-5. [How can I access a terminal physically on dArkOS](https://github.com/christianhaitian/arkos/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-dArkOS)
+1. [How do I configure my wifi connection in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-configure-my-wifi-connection-in-darkos)
+2. [How do I SSH into dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-ssh-into-dArkOS)
+3. [How do I change emulator cores in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-dArkOS)
+4. [How do I add and enable background music in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-add-and-enable-background-music-in-darkos)
+5. [How can I access a terminal physically on dArkOS](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-dArkOS)
 
 ## Q. How do I configure my wifi connection in dArkOS?
 ### A. For devices without built-in wifi, you must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  It's also been reported that this [TP-Link Archer T2U Nano AC600](https://www.amazon.com/gp/product/B07PB1X4CN/) unit works very well with dArkOS.  It's inexpensive and supports 2.4GHz and 5GHz wireless signals.  I personally used this [EDUP Nano USB 650Mbps](https://www.amazon.com/dp/B089QL35T2/) unit and it works very well with dArkOS.  It also is very inexpensive and supports 2.4Ghz and 5GHz wireless signals.  You then will need to do the following:
