@@ -3,7 +3,7 @@
 3. [How do I change emulator cores in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-change-emulator-cores-in-dArkOS)
 4. [How do I add and enable background music in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-add-and-enable-background-music-in-darkos)
 5. [How can I access a terminal physically on dArkOS](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-dArkOS)
-6. [Where is Kodi for the rk3566 devices like in ArkOS?](https://github.com/christianhaitian/dArkOS/wiki/Frequently-Asked-Questions#q-where-is-kodi-for-the-rk3566-devices-like-in-arkos)
+6. [Where is Kodi for the rk3566 devices (Miniloong Pocket 1, RK2023, RGB30, RGB20 Pro, RG353V/VS, RG353M and RG503) like in ArkOS?](https://github.com/christianhaitian/dArkOS/wiki/Frequently-Asked-Questions#q-where-is-kodi-for-the-rk3566-devices-like-in-arkos)
 
 ## Q. How do I configure my wifi connection in dArkOS?
 ### A. For devices without built-in wifi, you must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  It's also been reported that this [TP-Link Archer T2U Nano AC600](https://www.amazon.com/gp/product/B07PB1X4CN/) unit works very well with dArkOS.  It's inexpensive and supports 2.4GHz and 5GHz wireless signals.  I personally used this [EDUP Nano USB 650Mbps](https://www.amazon.com/dp/B089QL35T2/) unit and it works very well with dArkOS.  It also is very inexpensive and supports 2.4Ghz and 5GHz wireless signals.  You then will need to do the following:
@@ -82,7 +82,7 @@ Per game:
    *  You should now have a terminal login screen appear on the screen.  User: ark Password: ark
    *  If you'd like to go back to EmulationStation without restarting, do the following: `sudo systemctl restart emulationstation`
 
-## Q. Where is Kodi for the rk3566 devices like in ArkOS?
+## Q. Where is Kodi for the rk3566 devices (Miniloong Pocket 1, RK2023, RGB30, RGB20 Pro, RG353V/VS, RG353M and RG503) like in ArkOS?
 ### A. Kodi is still available for rk3566 devices and performs better than ever with hardware video decoding thanks to the newer kernel used in dArkOS.  It is a prepackaged build in the extra_packages/rk3566 subfolder of this git.  For your convenience, you can click on the link below to download it.  Then just copy it to your tools folder and launch from Options>Tools in the start menu.
 
 [Get Kodi for dArkOS](https://github.com/christianhaitian/dArkOS/raw/refs/heads/master/extra_packages/rk3566/Kodi-21.3-Omega-install.sh)
