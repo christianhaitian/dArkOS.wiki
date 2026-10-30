@@ -85,4 +85,4 @@ Per game:
 ## Q. Where is Kodi for the rk3566 devices like in ArkOS?
 ### A. Kodi is still available for rk3566 devices and performs better than ever with hardware video decoding thanks to the newer kernel used in dArkOS.  It is a prepackaged build in the extra_packages/rk3566 subfolder of this git.  For your convenience, you can click on the link below to download it.  Then just copy it to your tools folder and launch from Options>Tools in the start menu.
 
-[Get Kodi for dArkOS](https://github.com/christianhaitian/dArkOS/blob/master/extra_packages/rk3566/Kodi-21.3-Omega-install.sh)
+[Get Kodi for dArkOS](https://github.com/christianhaitian/dArkOS/raw/refs/heads/master/extra_packages/rk3566/Kodi-21.3-Omega-install.sh)
