@@ -4,6 +4,7 @@
 4. [How do I add and enable background music in dArkOS?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-do-i-add-and-enable-background-music-in-darkos)
 5. [How can I access a terminal physically on dArkOS](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-how-can-i-access-a-terminal-physically-on-dArkOS)
 6. [Where is Kodi for the rk3566 devices (Miniloong Pocket 1, RK2023, RGB30, RGB20 Pro, RG353V/VS, RG353M and RG503) like in ArkOS?](https://github.com/christianhaitian/dArkOS/wiki/Frequently-Asked-Questions#q-where-is-kodi-for-the-rk3566-devices-miniloong-pocket-1-rk2023-rgb30-rgb20-pro-rg353vvs-rg353m-and-rg503-like-in-arkos)
+7. [Can I load dArkOS onto the internal (emmc) storage for the RG353V and the RG353M?](https://github.com/christianhaitian/darkos/wiki/Frequently-Asked-Questions#q-can-i-load-darkos-onto-the-internal-emmc-storage)
 
 ## Q. How do I configure my wifi connection in dArkOS?
 ### A. For devices without built-in wifi, you must have a compatible USB wifi dongle plugged in.  See [this link](https://github.com/retrogamehandheld/oga/wiki/Frequently-Asked-Questions#what-wifi-adapters-work) for a compatible list of USB wifi dongles.  It's also been reported that this [TP-Link Archer T2U Nano AC600](https://www.amazon.com/gp/product/B07PB1X4CN/) unit works very well with dArkOS.  It's inexpensive and supports 2.4GHz and 5GHz wireless signals.  I personally used this [EDUP Nano USB 650Mbps](https://www.amazon.com/dp/B089QL35T2/) unit and it works very well with dArkOS.  It also is very inexpensive and supports 2.4Ghz and 5GHz wireless signals.  You then will need to do the following:
@@ -86,3 +87,28 @@ Per game:
 ### A. Kodi is still available for rk3566 devices and performs better than ever with hardware video decoding thanks to the newer kernel used in dArkOS.  It is a prepackaged build in the extra_packages/rk3566 subfolder of this git.  For your convenience, you can click on the link below to download it.  Then just copy it to your tools folder and launch from Options>Tools in the start menu.
 
 [Get Kodi for dArkOS](https://github.com/christianhaitian/dArkOS/raw/refs/heads/master/extra_packages/rk3566/Kodi-21.3-Omega-install.sh)
+
+## Q. Can I load dArkOS onto the internal (emmc) storage for the RG353V and the RG353M?
+### A. For RG353M and RG353V units, you can load dArkOS onto the internal (emmc) storage. See below:
+
+**Notes**
+- You must have at least 60 percent battery power available on your unit before the process can start. It is best to have it fully charged.
+- You must be able to boot dArkOS from an existing sd card installation.
+- You must have at least 8GBs of storage available on your roms partition. If you're using a 2 sd card setup, you must have at least 8GBs of free space on the 2nd sd card.
+- This will not work with fat32 formatted sd cards due to the 4GB max singular file size limitation
+- This is a fresh install of dArkOS onto your internal (emmc). Many settings and roms will not be transferred using this process except for the following:
+  - Display Panel settings such as contrast and saturation
+  - Kodi settings and plugins
+  - Drastic emulator configuration
+  - Most Emulationstation Settings (Some settings may need to be toggled such as preferred verbal warning voice and setting)
+  - Wireless internet settings
+- You should be able to do a backup and restore of your existing settings after the initial setup has been completed on your internal emmc storage.
+- If you'd like to load Android back onto the internal memory, check out [GammaOS-RK3566](https://github.com/TheGammaSqueeze/GammaOS-RK3566) by TheGammaSqueeze.
+
+Follow the instructions below:
+
+1. Download the latest dArkOS image available from the [releases page](https://github.com/christianhaitian/dArkOS/releases) for your RG353M or RG353V.  Make sure to download all 7z.001 and 7z.002 and 7z.003 (if available) files for the device.
+2. Using 7zip extract the .img file from the compressed file downloaded.  Make sure to do this from the 7z.001 file.
+3. Place the extracted .img file into the backup folder of your sd card. If you're using a 2 sd card setup, you must place it in the 2nd sd card's backup folder.
+4. Download this script and place it in the tools folder or your sd card. If you're using a 2 sd card setup, you must place it in the 2nd sd card's tool folder.
+5. Boot dArkOS on your device then go to Options, Tools, then Press A on dArkOS_353_emmc_flash and follow the directions on the screen.
