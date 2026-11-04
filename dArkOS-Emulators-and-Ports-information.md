@@ -19,6 +19,12 @@ Rom Folder: 3do \
 Extensions: .iso .ISO .bin .BIN .chd .CHD .cue .CUE \
 Bios: panafz1.bin or panafz10.bin or panafz10-norsa.bin or panafz10e-anvil.bin or panafz10e-anvil-norsa.bin or panafz1j.bin or panafz1j-norsa.bin or goldstar.bin or sanyotry.bin or 3do_arcade_saot.bin  See this link for more details: https://docs.libretro.com/library/opera/#bios
 
+### 3DS (Coming soon to RK3566 devices such as the RG353M Only!)
+Emulator: [lr-Azahar](https://github.com/azahar-emu/azahar) \
+Rom Folder: 3ds \
+Extensions: .3ds .3DS .3dsx .3DSX .z3dsx .Z3DSX .elf .ELF .axf .AXF .cci .CCI .zcci .ZCCI .cxi .CXI .zcxi .ZCXI .app .APP \
+Bios: None
+
 ### Adventure Vision
 Emulator: [lr-mess](https://docs.libretro.com/guides/arcade-getting-started/) \
 Rom Folder: advision \
@@ -561,7 +567,7 @@ Extensions: .d64 .D64 .n64 .N64 .n64dd .N64DD .ndd .NDD .z64 .Z64 \
 Bios: 64DD_IPL.bin
 
 ### Nintendo DS
-Emulator: [drastic standalone]() \
+Emulator: (**[drastic standalone]()**) [DSPerate standalone (Comming Soon!)](https://github.com/beebono/DSperate)\
 Rom Folder: nds \
 Extensions: .zip .ZIP .nds .NDS \
 Bios: nds_bios_arm7.bin (optional), nds_bios_arm9.bin (optional), nds_firmware.bin (optional) \
