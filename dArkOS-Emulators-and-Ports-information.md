@@ -329,6 +329,12 @@ Rom Folder: fds \
 Extensions: .nes .NES .unif .UNIF .unf .UNF .fds .FDS .zip .ZIP .7z .7Z \
 Bios: disksys.rom
 
+### Gamate (Coming Soon!)
+Emulator: [lr-superwhizkid](https://github.com/ryanmsartor/superwhizkid) \
+Rom Folder: gamate \
+Extensions: .bin .BIN .gam .GAM \
+Bios: gamate_bios_umc.bin or gamate_bios_bit.bin
+
 ### Game Boy
 Emulator: (**[lr-gambatte](https://docs.libretro.com/library/gambatte/)**) [lr-mgba](https://docs.libretro.com/library/mgba/) [lr-tgbdual](https://docs.libretro.com/library/tgb_dual/) [lr-DoubleCherryGB](https://github.com/TimOelrichs/doublecherryGB-libretro/tree/master/libretro) [Mednafen](https://mednafen.github.io/) \
 Rom Folder: gb \
@@ -658,6 +664,12 @@ Notes:
 - Certain games (ex. Looney Tunes Sheep Rider, Jedi Power Battles and 2xtreme/espn extreme games) need to have SMC Checks disabled or games will eventually slow down and crash in the pcsx-rearmed core.  Retroarch Quick Menu > Options > (Speed Hack) Disable SMC check.
 - iS: Internal Section: Change PSX clock to 45 to get past the boot screen.
 - Parasite Eve Games: Change PSX Clock to 64 (100%) for one of the Parasite Eve games to get past certain sections.
+
+### Playstation 2 (PS2) (Coming Soon to rk3566 only!)
+Emulator: [armsx2 standalone](https://github.com/ARMSX2/ARMSX2) \
+Rom Folder: ps2 \
+Extensions: .cue .CUE .chd .CHD .cso .CSO .ciso .CISO .iso .ISO .gz .GZ .elf .ELF .bin .BIN .mdf .MDF .nrg .NRG .dump .DUMP .img .IMG \
+Bios: Any valid PS2 bios
 
 ### Playstation Portable (PSP)
 Emulator: (**[ppsspp](https://github.com/hrydgard/ppsspp) standalone**) [ppsspp-go standalone](https://github.com/christianhaitian/ppsspp-go2) [lr-ppsspp](https://github.com/hrydgard/ppsspp) \
