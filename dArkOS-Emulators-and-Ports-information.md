@@ -730,7 +730,7 @@ Extensions: .mdx .MDX .md .MD .smd .SMD .gen .GEN .bin .BIN .cue .CUE .iso .ISO 
 Bios: None
 
 ### Sega Saturn
-Emulator: (**[yabasanshiro-pirry](https://github.com/pirrypirrypirry/yabasanshiro-pirry.git)**) [lr-yabasanshiro](https://docs.libretro.com/library/yabasanshiro/) \ [lr-yabause](https://docs.libretro.com/library/yabasanshiro/)
+Emulator: (**[yabasanshiro-pirry](https://github.com/pirrypirrypirry/yabasanshiro-pirry.git)**) [lr-yabasanshiro](https://docs.libretro.com/library/yabasanshiro/) [lr-yabause](https://docs.libretro.com/library/yabasanshiro/) \
 Rom Folder: saturn \
 Extensions: .img .IMG .cue .CUE .chd .CHD .iso .ISO .m3u .M3U \
 Bios: saturn_bios.bin (Optional)
